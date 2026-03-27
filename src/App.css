@@ -1,0 +1,26 @@
+body{
+  margin:0;
+  font-family: Arial, sans-serif;
+  background:#f4f6f8;
+}
+
+.container{
+  padding:30px;
+  text-align:center;
+}
+
+.users{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+}
+
+.card{
+  background:white;
+  padding:20px;
+  margin:15px;
+  width:250px;
+  border-radius:10px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+  text-align:left;
+}
