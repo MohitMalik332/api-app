@@ -24,3 +24,52 @@ body{
   box-shadow:0 5px 15px rgba(0,0,0,0.1);
   text-align:left;
 }
+
+.users{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+}
+
+.card{
+  background:white;
+  padding:20px;
+  margin:15px;
+  width:260px;
+  border-radius:15px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.1);
+  text-align:center;
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+}
+
+.card img{
+  width:100px;
+  height:100px;
+  border-radius:50%;
+  margin-bottom:10px;
+}
+
+.card h3{
+  margin:10px 0 5px;
+}
+
+.card p{
+  color:#555;
+  font-size:14px;
+}
+
+h1 {
+  color: royalblue;
+}
+
+input{
+  padding:10px;
+  width:300px;
+  margin-bottom:20px;
+  border-radius:8px;
+  border:1px solid #ccc;
+}
